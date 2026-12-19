@@ -4,4 +4,4 @@
 
 ## 更新地址
 
-客户端自动更新读取：`https://github.com/qq499797400-cpu/jaykou-suite-updates/releases/latest/download/manifest.json`
+客户端自动更新读取：`https://github.com/qq499797400-cpu/JAYKOU411-TAOTU-UPDATE/releases/latest/download/manifest.json`
